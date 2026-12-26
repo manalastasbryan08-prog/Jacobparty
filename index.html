@@ -21,6 +21,7 @@ h2{margin:0 0 .5rem;color:var(--accent)}
 input,select,button{font:inherit;width:100%;padding:.6rem 1rem;margin-top:.6rem;border-radius:2rem;border:2px solid var(--accent);background:var(--bg);color:var(--ink)}
 button{background:#c81e2c;color:#fff;font-weight:800;cursor:pointer}
 [hidden]{display:none}
+.btn{display:block;margin-top:.6rem;padding:.7rem 1rem;border-radius:2rem;background:#c81e2c;color:#fff;font-weight:800;text-decoration:none}
 body{background:url("data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A//www.w3.org/2000/svg%27%20width%3D%27200%27%20height%3D%27200%27%20viewBox%3D%270%200%20200%20200%27%3E%3Cg%20transform%3D%27%27%3E%3Cpath%20d%3D%27M0%200L200%200M0%200L190%2062M0%200L162%20118M0%200L118%20162M0%200L62%20190M0%200L0%20200M35%200Q28%204%2033%2011Q26%2013%2028%2021Q20%2020%2021%2028Q13%2026%2011%2033Q4%2028%200%2035M70%200Q57%209%2067%2022Q51%2026%2057%2041Q41%2041%2041%2057Q26%2051%2022%2067Q9%2057%200%2070M110%200Q89%2014%20105%2034Q80%2041%2089%2065Q64%2064%2065%2089Q41%2080%2034%20105Q14%2089%200%20110M155%200Q126%2020%20147%2048Q113%2058%20125%2091Q90%2090%2091%20125Q58%20113%2048%20147Q20%20126%200%20155M195%200Q158%2025%20185%2060Q142%2073%20158%20115Q113%20113%20115%20158Q73%20142%2060%20185Q25%20158%200%20195%27%20fill%3D%27none%27%20stroke%3D%27%23ffffff99%27%20stroke-width%3D%271.5%27/%3E%3C/g%3E%3C/svg%3E") left top/55vmin no-repeat fixed,url("data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A//www.w3.org/2000/svg%27%20width%3D%27200%27%20height%3D%27200%27%20viewBox%3D%270%200%20200%20200%27%3E%3Cg%20transform%3D%27translate%28200%29%20scale%28-1%201%29%27%3E%3Cpath%20d%3D%27M0%200L200%200M0%200L190%2062M0%200L162%20118M0%200L118%20162M0%200L62%20190M0%200L0%20200M35%200Q28%204%2033%2011Q26%2013%2028%2021Q20%2020%2021%2028Q13%2026%2011%2033Q4%2028%200%2035M70%200Q57%209%2067%2022Q51%2026%2057%2041Q41%2041%2041%2057Q26%2051%2022%2067Q9%2057%200%2070M110%200Q89%2014%20105%2034Q80%2041%2089%2065Q64%2064%2065%2089Q41%2080%2034%20105Q14%2089%200%20110M155%200Q126%2020%20147%2048Q113%2058%20125%2091Q90%2090%2091%20125Q58%20113%2048%20147Q20%20126%200%20155M195%200Q158%2025%20185%2060Q142%2073%20158%20115Q113%20113%20115%20158Q73%20142%2060%20185Q25%20158%200%20195%27%20fill%3D%27none%27%20stroke%3D%27%23ffffff99%27%20stroke-width%3D%271.5%27/%3E%3C/g%3E%3C/svg%3E") right top/55vmin no-repeat fixed,var(--bg)}
 section{background:url("data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A//www.w3.org/2000/svg%27%20width%3D%27200%27%20height%3D%27200%27%20viewBox%3D%270%200%20200%20200%27%3E%3Cg%20transform%3D%27translate%28200%29%20scale%28-1%201%29%27%3E%3Cpath%20d%3D%27M0%200L200%200M0%200L190%2062M0%200L162%20118M0%200L118%20162M0%200L62%20190M0%200L0%20200M35%200Q28%204%2033%2011Q26%2013%2028%2021Q20%2020%2021%2028Q13%2026%2011%2033Q4%2028%200%2035M70%200Q57%209%2067%2022Q51%2026%2057%2041Q41%2041%2041%2057Q26%2051%2022%2067Q9%2057%200%2070M110%200Q89%2014%20105%2034Q80%2041%2089%2065Q64%2064%2065%2089Q41%2080%2034%20105Q14%2089%200%20110M155%200Q126%2020%20147%2048Q113%2058%20125%2091Q90%2090%2091%20125Q58%20113%2048%20147Q20%20126%200%20155M195%200Q158%2025%20185%2060Q142%2073%20158%20115Q113%20113%20115%20158Q73%20142%2060%20185Q25%20158%200%20195%27%20fill%3D%27none%27%20stroke%3D%27%2388888855%27%20stroke-width%3D%271.5%27/%3E%3C/g%3E%3C/svg%3E") right top/9rem no-repeat,var(--card)}
 
@@ -36,9 +37,7 @@ section{background:url("data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A//www.w3.o
 <section><h2>Gift ideas</h2><p>Your presence is enough. If you wish to give: 🧩 toys, 📚 books or 💌 a monetary gift.</p></section>
 <section><h2>Dress code</h2><p>Red and blue, or your favorite superhero outfit</p><p class="z">🔴 🔵</p></section>
 <section><h2>RSVP</h2><p>Please reply by January 9, 2027.</p>
-<input id="n" aria-label="Your name" placeholder="Your name">
-<select id="a" aria-label="Answer"><option>Yes, I’ll be there</option><option>Sorry, I can’t make it</option></select>
-<button id="b" type="button">Send RSVP</button><p id="m" role="status"></p></section>
+<a class="btn" href="https://forms.gle/r3yTXdZUBzeQEoCg8" target="_blank" rel="noopener">Mag-RSVP dito</a></section>
 <section><h2>See you, heroes!</h2><p>Love, Brix 🦸</p></section>
 </main>
 <script>
@@ -47,7 +46,6 @@ $('o').onclick=function(){$('open').hidden=true;$('page').hidden=false;scrollTo(
 function tick(){var s=Math.max(0,(new Date('2027-01-19T14:00:00+08:00')-Date.now())/1000|0);
 $('c').textContent=(s/86400|0)+' days, '+(s/3600%24|0)+' hours, '+(s/60%60|0)+' minutes, '+s%60+' seconds to go';}
 tick();setInterval(tick,1000);
-$('b').onclick=function(){var n=$('n').value.trim();$('m').textContent=n?'Thank you, '+n+'! This is a sample, so your reply was not sent.':'Please type your name first.'};
 </script>
 </body>
 </html>
