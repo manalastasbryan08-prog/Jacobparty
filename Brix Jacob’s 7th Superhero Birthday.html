@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Brix Jacob’s 7th Superhero Birthday</title>
+<meta name="claude:search" content="A sample superhero-themed seventh birthday website invitation with placeholder details. Guests tap to open it, then see event details, a countdown, gift ideas, dress code and an RSVP form.">
+<link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@500;800&display=swap" rel="stylesheet">
+<style>
+:root{box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);--bg:#1d4ed8;--card:#fff;--ink:#14205c;--accent:#d11f2d}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){color-scheme:dark;--bg:#0b1440;--card:#18245e;--ink:#eef1ff;--accent:#ff6b73}}
+:root[data-theme="dark"]{color-scheme:dark;--bg:#0b1440;--card:#18245e;--ink:#eef1ff;--accent:#ff6b73}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:500 18px/1.5 "Baloo 2",system-ui,sans-serif;text-align:center}
+main,#open{max-width:28rem;margin:auto;padding:1rem}
+section{background:var(--card);border:4px solid var(--accent);box-shadow:6px 6px 0 #14205c;border-radius:1.25rem;padding:1.25rem;margin:1rem 0}
+h1{font-size:2.6rem;line-height:1;margin:.3rem 0;color:var(--accent)}
+h2{margin:0 0 .5rem;color:var(--accent)}
+.z{font-size:2.6rem;margin:0}
+.photo{width:11rem;height:11rem;border-radius:50%;border:5px solid var(--accent);margin:1rem auto;display:grid;place-content:center}
+input,select,button{font:inherit;width:100%;padding:.6rem 1rem;margin-top:.6rem;border-radius:2rem;border:2px solid var(--accent);background:var(--bg);color:var(--ink)}
+button{background:#c81e2c;color:#fff;font-weight:800;cursor:pointer}
+[hidden]{display:none}
+</style>
+</head>
+<body>
+<div id="open">
+<section><p class="z">🦸 ⚡ 🏙️</p><h1>You are invited!</h1><button id="o" type="button">Tap to open</button></section>
+</div>
+<main id="page" hidden>
+<section><p>Calling all heroes!</p><h1>Brix Jacob G. Manalastas</h1><h2>is turning 7!</h2><div class="photo">Photo ni Brix</div><p class="z">💥 ⭐ 💥</p></section>
+<section><h2>Event details</h2><p><b>Sample date: Saturday, January 16, 2027</b><br>2:00 PM<br>Sample Party Hall, Sample Street</p><p id="c"></p></section>
+<section><h2>Gift ideas</h2><p>Your presence is enough. If you wish to give: 🧩 toys, 📚 books or 💌 a monetary gift.</p></section>
+<section><h2>Dress code</h2><p>Red and blue, or your favorite superhero outfit</p><p class="z">🔴 🔵</p></section>
+<section><h2>RSVP</h2><p>Please reply by January 9, 2027.</p>
+<input id="n" aria-label="Your name" placeholder="Your name">
+<select id="a" aria-label="Answer"><option>Yes, I’ll be there</option><option>Sorry, I can’t make it</option></select>
+<button id="b" type="button">Send RSVP</button><p id="m" role="status"></p></section>
+<section><h2>See you, heroes!</h2><p>Love, Brix 🦸</p></section>
+</main>
+<script>
+var $=function(i){return document.getElementById(i)};
+$('o').onclick=function(){$('open').hidden=true;$('page').hidden=false;scrollTo(0,0)};
+function tick(){var s=Math.max(0,(new Date('2027-01-16T14:00:00+08:00')-Date.now())/1000|0);
+$('c').textContent=(s/86400|0)+' days, '+(s/3600%24|0)+' hours, '+(s/60%60|0)+' minutes, '+s%60+' seconds to go';}
+tick();setInterval(tick,1000);
+$('b').onclick=function(){var n=$('n').value.trim();$('m').textContent=n?'Thank you, '+n+'! This is a sample, so your reply was not sent.':'Please type your name first.'};
+</script>
+</body>
+</html>
